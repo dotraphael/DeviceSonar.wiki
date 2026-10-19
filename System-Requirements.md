@@ -1,3 +1,5 @@
+Review the minimum and recommended requirements for the DeviceSonar server, Windows agents, and web portal before beginning installation.
+
 ## Server Requirements
 
 The DeviceSonar server ships as a self-contained `linux-x64` Docker image. Anywhere that can run an OCI container is a supported deployment target - your own Windows/Linux host, or a managed service on AWS or Azure.
