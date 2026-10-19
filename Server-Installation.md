@@ -1,3 +1,5 @@
+The DeviceSonar server ships as a Linux Docker container. Run it on Docker Desktop, a Linux host, AWS, or Azure.
+
 ## What You Download
 
 Two files that can be downloaded from https://github.com/dotraphael/DeviceSonar/releases pair together for every release:
