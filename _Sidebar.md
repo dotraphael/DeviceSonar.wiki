@@ -37,9 +37,3 @@
 - [FAQ](FAQ)
 - [Troubleshooting](Troubleshooting)
 - [Glossary](Glossary)
-
-**Project**
-
-- [Sync Tool](Sync-Tool)
-- [Changelog](Changelog)
-- [Roadmap](Roadmap)
