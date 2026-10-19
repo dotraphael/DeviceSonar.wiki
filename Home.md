@@ -1,3 +1,5 @@
+DeviceSonar is a Windows device inventory and management platform built for IT teams. It fills the gap that exists in Intune and other MDM solutions when it comes to detailed inventory collection, vulnerability tracking, alerting, and reporting. Through a client-server architecture with a web portal and lightweight Windows agents, DeviceSonar provides the depth of visibility that endpoint management tools were not designed to deliver.
+
 ## What is DeviceSonar?
 
 DeviceSonar helps IT administrators maintain complete visibility over their Windows device fleet. Agents installed on each managed device collect detailed hardware and software inventory data using WMI, Windows Registry, and PowerShell. This data is encrypted, transmitted securely to a central server, and made available through an interactive web dashboard.
